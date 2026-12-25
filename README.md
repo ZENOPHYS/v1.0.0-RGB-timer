@@ -2,8 +2,8 @@
 
 ## movements
 >Right click drag to move around
->Left click lets you access to buttons
->use the key to start / reset / pause the time while in game
+    >Left click lets you access to buttons
+        >use the key to start / reset / pause the time while in game
 
 ## features
 >customizable RGB colour / speed / style
